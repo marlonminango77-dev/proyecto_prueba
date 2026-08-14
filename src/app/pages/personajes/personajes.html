@@ -1,0 +1,27 @@
+<p>personajes works!</p>
+<h1>Personajes</h1>
+
+<div class="contenedor">
+
+  @for (personaje of personajes; track personaje.id) {
+
+    <div class="tarjeta">
+
+      <img
+        [src]="personaje.image"
+        [alt]="personaje.name"
+      >
+
+      <h2>{{ personaje.name }}</h2>
+
+      <p>
+        Estado:
+        {{ personaje.status }}
+      </p>
+
+
+    </div>
+
+  }
+
+</div>
