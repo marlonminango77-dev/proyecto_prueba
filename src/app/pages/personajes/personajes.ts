@@ -18,7 +18,7 @@ export class Personajes implements OnInit {
 
   private personajesService = inject(PersonajesService);
 
-  ngOnInit(): void {
+  ngOnInit(){
 
     this.personajesService.obtenerPersonajes()
       .subscribe({

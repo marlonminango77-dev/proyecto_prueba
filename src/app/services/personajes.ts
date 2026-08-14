@@ -6,11 +6,11 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class PersonajesService {
-  
+
   private http = inject(HttpClient);
   private apiUrl = 'https://rickandmortyapi.com/api/character';
 
-  obtenerPersonajes(): Observable<any> {
+  obtenerPersonajes(){
     return this.http.get<any>(this.apiUrl);
   }
   
